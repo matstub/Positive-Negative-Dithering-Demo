@@ -22,7 +22,8 @@ main.m
 ```
 
 ## References
-[1] Fan, H., Li, S., Shao, C., Shen, Y., Yao, X.-R., and Zhao, Q., "Enhanced Fourier single-pixel imaging via positive–negative dithering," *Optics Letters*, 50(7), 2247–2250 (2025). https://doi.org/10.1364/OL.551685
+[1] Fan, H., Li, S., Shao, C., Shen, Y., Yao, X.-R., and Zhao, Q., "Enhanced Fourier single-pixel imaging via positive–negative dithering," *Optics Letters*, 50(7), 2247–2250 (2025). [https://doi.org/10.1364/OL.551685](https://doi.org/10.1364/OL.551685)
+
 [2] Agustsson, E., and Timofte, R., "NTIRE 2017 Challenge on Single Image Super-Resolution: Dataset and Study," *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops* (CVPRW), 2017.
 
 ## Citations
